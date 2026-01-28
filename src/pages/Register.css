@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Layout */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef3ff, #dbe4ff);
+  padding: 20px;
+}
+
+/* Card */
+.register-box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 12px 30px rgba(31, 59, 179, 0.2);
+  animation: fadeIn 0.4s ease;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f3bb3;
+}
+
+/* Floating Inputs */
+.floating-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.floating-group input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1.5px solid #d6defa;
+  font-size: 15px;
+  background: #f6f8ff;
+  outline: none;
+}
+
+.floating-group label {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  color: #7a86b8;
+  font-size: 14px;
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: 0.2s ease;
+  background: white;
+  padding: 0 6px;
+}
+
+/* Floating animation */
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label {
+  top: -7px;
+  font-size: 12px;
+  color: #4b6cff;
+}
+
+/* Password */
+.password-group input {
+  padding-right: 44px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.eye-icon:hover {
+  transform: translateY(-50%) scale(1.15);
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4b6cff, #3b58d4);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.register-btn:hover {
+  box-shadow: 0 8px 22px rgba(75, 108, 255, 0.4);
+}
+
+.register-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Footer */
+.login-text {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #4b6cff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 420px) {
+  .register-box {
+    padding: 32px 24px;
+  }
+}

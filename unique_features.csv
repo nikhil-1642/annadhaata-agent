@@ -1,0 +1,45 @@
+Feature,Unique_Value
+Temperature,9.944994759 - 54.77993503
+Humidity,10.19958939 - 99.64634809
+Rainfall,20.75707821 - 385.086491
+PH,3.686161562 - 9.407343312
+Nitrogen,50.58 - 96.1975
+Phosphorous,32.8965 - 149.099313
+Potassium,41.8415 - 149.22425
+Carbon,0.5 - 2.5
+Soil,Loamy Soil
+Soil,Peaty Soil
+Soil,Acidic Soil
+Soil,Neutral Soil
+Soil,Alkaline Soil
+Crop,rice
+Crop,wheat
+Crop,Mung Bean
+Crop,Tea
+Crop,millet
+Crop,maize
+Crop,Lentil
+Crop,Jute
+Crop,Coffee
+Crop,Cotton
+Crop,Ground Nut
+Crop,Peas
+Crop,Rubber
+Crop,Sugarcane
+Crop,Tobacco
+Crop,Kidney Beans
+Crop,Moth Beans
+Crop,Coconut
+Crop,Black gram
+Crop,Adzuki Beans
+Crop,Pigeon Peas
+Crop,Chickpea
+Crop,banana
+Crop,grapes
+Crop,apple
+Crop,mango
+Crop,muskmelon
+Crop,orange
+Crop,papaya
+Crop,pomegranate
+Crop,watermelon

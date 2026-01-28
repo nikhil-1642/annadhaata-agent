@@ -1,0 +1,83 @@
+/* Layout */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef3ff, #dde6ff);
+  padding: 20px;
+}
+
+/* Card */
+.profile-box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 12px 30px rgba(31, 59, 179, 0.2);
+  animation: fadeIn 0.4s ease;
+  text-align: left;
+}
+
+/* Title */
+.profile-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f3bb3;
+}
+
+/* Fields */
+.profile-field {
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #333;
+}
+
+.profile-field .label {
+  font-weight: 600;
+  color: #4b6cff;
+}
+
+/* Logout Button */
+.logout-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff4b4b, #d43b3b);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+  box-shadow: 0 8px 22px rgba(255, 75, 75, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .profile-box {
+    padding: 32px 24px;
+  }
+
+  .profile-field {
+    font-size: 14px;
+  }
+}
