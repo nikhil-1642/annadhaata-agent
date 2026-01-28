@@ -510,7 +510,7 @@ def yield_prediction():
         return jsonify({"success": False, "error": str(e)}), 500
 
 
-API_KEY = "579b464db66ec23bdd0000016d4649d5b923412861068b7c0322e474"
+API_KEY = "579b464db66ec"
 BASE_URL = "https://api.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070"
 
 
@@ -620,7 +620,7 @@ def get_markets():
     data = response.json()
     markets = sorted({r["market"] for r in data.get("records", [])})
     return jsonify({"markets": markets})
-GOOGLE_API_KEY = "AIzaSyB5cROuoOcFD3vhPH0bVprDwT5fML2166g"
+GOOGLE_API_KEY = "AIz"
 genai.configure(api_key=GOOGLE_API_KEY)
 model = genai.GenerativeModel("gemini-2.5-flash")
 
@@ -994,4 +994,5 @@ def complete_irrigation():
         return jsonify({"success": False, "message": str(e)}), 500
 
 if __name__ == "__main__":
+
     app.run(port=5050, debug=True)
